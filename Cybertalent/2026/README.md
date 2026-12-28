@@ -7,7 +7,6 @@ Write-ups from the Cybertalent Capture the Flag (CTF), organised by the Norwegia
 | ID | Challenge | Category | Key topics | Points |
 |---|---|---|---|---:|
 | 1.1.1–1.1.8 | Corax Intro | Fundamentals | SSH, file transfer, port forwarding, DNS | 8 |
-| 1.2.1 | [Hemmeligheter](1_Grunnleggende/1.2.1_Hemmeligheter/README.md) | Network Forensics | PCAP analysis, Wireshark | 3 |
 | 1.3.1 | [Eksklusivt](1_Grunnleggende/1.3.1_Eksklusivt/README.md) | Reverse Engineering | ELF, decompilation, XOR | 3 |
 | 1.4.1 | [Rollebytte](1_Grunnleggende/1.4.1_Rollebytte/README.md) | Binary Exploitation | Buffer overflow, C structs | 3 |
 | 1.5.1 | [Kjeks](1_Grunnleggende/1.5.1_Kjeks/README.md) | Web Security | Cookies, JWT | 3 |
