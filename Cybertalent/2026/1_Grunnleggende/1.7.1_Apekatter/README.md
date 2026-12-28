@@ -38,7 +38,8 @@ let last = null;
 
 After collecting the sequence, I examined the different symbols and their distribution.
 
-<img width="2045" height="1145" alt="apekatt" src="https://github.com/user-attachments/assets/f8a5aa8e-6203-462e-859b-dc49a5c30e7d" />
+<img width="2045" height="1092" alt="apekatt" src="https://github.com/user-attachments/assets/0e62d580-028f-4ecc-9fcc-0c3f8b62c1c3" />
+
 
 
 *Analysis of the collected emoji sequence using Browser Developer Tools.*
